@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Loja Online</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>🛒 Minha Loja</h1>
+    <nav>
+      <a href="#">Início</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="banner">
+    <h2>Promoções Especiais!</h2>
+    <p>Ofertas imperdíveis em todos os produtos.</p>
+    <button onclick="scrollToProducts()">Ver Produtos</button>
+  </section>
+
+  <section id="produtos">
+    <h2>Nossos Produtos</h2>
+    <div class="grid">
+      <div class="produto">
+        <img src="imagens/produto1.jpg" alt="Produto 1">
+        <h3>Camisa Estilosa</h3>
+        <p>R$ 89,90</p>
+        <button onclick="adicionarCarrinho('Camisa Estilosa')">Comprar</button>
+      </div>
+
+      <div class="produto">
+        <img src="imagens/produto2.jpg" alt="Produto 2">
+        <h3>Tênis Confortável</h3>
+        <p>R$ 199,90</p>
+        <button onclick="adicionarCarrinho('Tênis Confortável')">Comprar</button>
+      </div>
+
+      <div class="produto">
+        <img src="imagens/produto3.jpg" alt="Produto 3">
+        <h3>Relógio Moderno</h3>
+        <p>R$ 149,90</p>
+        <button onclick="adicionarCarrinho('Relógio Moderno')">Comprar</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Entre em contato: <a href="mailto:contato@minhaloja.com">contato@minhaloja.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Minha Loja - Todos os direitos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+* {
